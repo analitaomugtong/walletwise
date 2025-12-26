@@ -1,0 +1,4 @@
+WalletWiseApp/bin/
+*.class
+.vscode/
+.idea/

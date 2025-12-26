@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        "WalletWiseApp\\src"
+    ],
+    "java.project.referencedLibraries": [
+        "WalletWiseApp\\lib\\mysql-connector-j-9.5.0.jar",
+        "WalletWiseApp\\lib\\flatlaf-3.7.jar",
+        "WalletWiseApp\\lib\\junit-platform-console-standalone-1.10.0.jar"
+       
+
+    ]
+}
